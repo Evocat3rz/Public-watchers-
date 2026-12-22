@@ -1,0 +1,6 @@
+{
+  "name": "PublicWatch",
+  "description": "Searchable database of U.S. politicians and illustrative sample public stock trades and disclosed holdings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
